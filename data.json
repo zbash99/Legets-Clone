@@ -1,25 +1,41 @@
 {
-  "generated_at": "2026-11-29T15:10:55+00:00",
+  "generated_at": "2026-11-30T18:31:18+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
     {
-      "id": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/",
-      "title": "\u2018I just don\u2019t know the rules anymore\u2019: Nvidia and Jensen Huang\u2019s mockery of modern HR",
-      "summary": "The scandal-ridden executive&#39;s shocking return is antithetical to everything practitioners tell themselves about how organizations should function and how leaders should behave.",
+      "id": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/",
+      "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
+      "summary": "Pay history disclosures, voluntary or otherwise, can be a thorny compliance issue depending on the jurisdiction.",
       "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
-      "url": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/"
+      "published": "Mon, 30 Nov 2026 12:57:00 -0500",
+      "url": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/"
     },
     {
-      "id": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
-      "title": "Employers expect new hires to have a \u2018willingness to learn\u2019",
-      "summary": "While a growing number of organizations want to upskill existing employees, more than a third say they&rsquo;re looking for employees with &ldquo;expertise in new areas.&rdquo;",
+      "id": "https://www.hrdive.com/spons/finish-strong-start-ready-a-small-business-year-end-checklist-for-2026/874858/",
+      "title": "Finish strong, start ready: A small business year-end checklist for 2026",
+      "summary": "Focus on these three critical areas to set your small business up for success in the new year.",
       "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
-      "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/finish-strong-start-ready-a-small-business-year-end-checklist-for-2026/874858/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
+      "title": "The costs of confusion: Why disjointed benefits tech disrupts the employee experience",
+      "summary": "Disjointed benefits technology confuses employees and raises costs. Unified platforms offer clarity.",
+      "source": "HR Dive",
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/",
+      "title": "Employers are asking candidates about AI skills. The answers rarely count.",
+      "summary": "68% of HR leaders ask what candidates built with AI. Of those, 53% say it won&#39;t sway hiring or pay.",
+      "source": "HR Dive",
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/"
     },
     {
       "id": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
@@ -30,28 +46,28 @@
       "url": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/"
     },
     {
+      "id": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
+      "title": "Employers expect new hires to have a \u2018willingness to learn\u2019",
+      "summary": "While a growing number of organizations want to upskill existing employees, more than a third say they&rsquo;re looking for employees with &ldquo;expertise in new areas.&rdquo;",
+      "source": "HR Dive",
+      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
+      "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/",
+      "title": "\u2018I just don\u2019t know the rules anymore\u2019: Nvidia and Jensen Huang\u2019s mockery of modern HR",
+      "summary": "The scandal-ridden executive&#39;s shocking return is antithetical to everything practitioners tell themselves about how organizations should function and how leaders should behave.",
+      "source": "HR Dive",
+      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
+      "url": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/"
+    },
+    {
       "id": "https://www.hrdive.com/news/cardi-b-am-i-the-drama-analysis/875706/",
       "title": "We owe Cardi B \u2014 and all working mothers \u2014 an apology",
       "summary": "In light of Cardi B&rsquo;s 2027 Grammy Awards nomination, HR Dive reporter Caroline Colvin revisits decade-old claims the rapper would never be successful as a working mother.",
       "source": "HR Dive",
       "published": "Wed, 25 Nov 2026 10:29:00 -0500",
       "url": "https://www.hrdive.com/news/cardi-b-am-i-the-drama-analysis/875706/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875617/",
-      "title": "Former Uber worker alleges disability bias after termination following work-from-home accommodation",
-      "summary": "The worker was fired a couple weeks into her new arrangement, but Uber relied on her not following a policy she&rsquo;d never been trained on, she said.",
-      "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 15:04:00 -0500",
-      "url": "https://www.hrdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875617/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/",
-      "title": "Many companies use AI, but few pair it with culture changes, report says",
-      "summary": "CHROs who emphasize the connection between culture and artificial intelligence tool use were &ldquo;twice as likely to sustain superior market performance,&rdquo; per a new report.",
-      "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 15:04:00 -0500",
-      "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
     },
     {
       "id": "https://www.hrdive.com/news/dishonesty-and-unprotected-absences-not-fmla-use-caused-csx-to-fire-worke/875614/",
@@ -62,28 +78,12 @@
       "url": "https://www.hrdive.com/news/dishonesty-and-unprotected-absences-not-fmla-use-caused-csx-to-fire-worke/875614/"
     },
     {
-      "id": "https://www.hrdive.com/news/court-blocks-dhs-policy-limiting-international-student-training-opportuniti/875568/",
-      "title": "Court blocks DHS policy limiting international student training opportunities",
-      "summary": "The higher education groups suing to strike down new limits on the Curricular Practical Training program are likely to succeed, a federal judge ruled.&nbsp;",
+      "id": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/",
+      "title": "Many companies use AI, but few pair it with culture changes, report says",
+      "summary": "CHROs who emphasize the connection between culture and artificial intelligence tool use were &ldquo;twice as likely to sustain superior market performance,&rdquo; per a new report.",
       "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 10:50:00 -0500",
-      "url": "https://www.hrdive.com/news/court-blocks-dhs-policy-limiting-international-student-training-opportuniti/875568/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/",
-      "title": "Training is key to AI adoption \u2014 but is still hitting roadblocks",
-      "summary": "Unbalanced access to artificial intelligence tool training may limit broader uptake and stifle company transformation, some studies show.",
-      "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 10:49:00 -0500",
-      "url": "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/fox-allegedly-fired-news-host-with-facial-disability-viewers-mocked-her-appearance/875488/",
-      "title": "Fox TV fired news host with facial disability because viewers mocked her appearance, lawsuit alleges",
-      "summary": "The station&rsquo;s news director allegedly believed the online comments would hurt the station and his career, according to the complaint.",
-      "source": "HR Dive",
-      "published": "Mon, 23 Nov 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/fox-allegedly-fired-news-host-with-facial-disability-viewers-mocked-her-appearance/875488/"
+      "published": "Tue, 24 Nov 2026 15:04:00 -0500",
+      "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
     }
   ]
 }
