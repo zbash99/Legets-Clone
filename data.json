@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-11-30T18:31:18+00:00",
+  "generated_at": "2026-12-02T01:23:02+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/",
+      "title": "9th Circuit revives Union Pacific worker\u2019s eye-test disability claim",
+      "summary": "While the worker failed two railroad-administered vision tests, he passed three similar, privately administered tests during the same period.",
+      "source": "HR Dive",
+      "published": "Tue, 01 Dec 2026 16:07:00 -0500",
+      "url": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/",
+      "title": "Former Trader Joe\u2019s worker alleges sexual orientation bias after firing for kissing co-worker",
+      "summary": "The worker had a contentious workplace relationship with her ex-girlfriend &mdash; but also pointed to a heterosexual co-worker who engaged in similar conduct but was not fired.",
+      "source": "HR Dive",
+      "published": "Tue, 01 Dec 2026 16:07:00 -0500",
+      "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+      "title": "Workers using AI say they feel like managers \u2014 without the training",
+      "summary": "Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said.",
+      "source": "HR Dive",
+      "published": "Tue, 01 Dec 2026 10:30:00 -0500",
+      "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/",
+      "title": "Ex-Walmart employee\u2019s \u2018run-of-the-mill\u2019 workplace conflicts didn\u2019t show bias, 6th Circuit says",
+      "summary": "The case is one of a handful of decisions to wrangle with the limitations of the U.S. Supreme Court&rsquo;s 2024 decision on harm standards under Title VII.",
+      "source": "HR Dive",
+      "published": "Mon, 30 Nov 2026 15:52:00 -0500",
+      "url": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+      "title": "More employers say AI is driving, not reducing, job growth",
+      "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
+      "source": "HR Dive",
+      "published": "Mon, 30 Nov 2026 15:52:00 -0500",
+      "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/two-major-restaurant-players-added-new-hr-leaders-in-november/875898/",
+      "title": "Wendy\u2019s, P.F. Chang\u2019s added new HR leaders in November",
+      "summary": "Philip Morris International and multiple home design brands also announced big appointments.",
+      "source": "HR Dive",
+      "published": "Mon, 30 Nov 2026 15:51:00 -0500",
+      "url": "https://www.hrdive.com/news/two-major-restaurant-players-added-new-hr-leaders-in-november/875898/"
+    },
     {
       "id": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/",
       "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
@@ -36,54 +84,6 @@
       "source": "HR Dive",
       "published": "Mon, 30 Nov 2026 05:00:00 -0500",
       "url": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
-      "title": "Collective action rights under FLSA are not waivable without an arbitration agreement, judge rules",
-      "summary": "The plaintiff&rsquo;s lawyer called the order &ldquo;an important decision for every worker who has been handed paperwork and told to sign away their rights before they can get a job.&rdquo;",
-      "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
-      "url": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
-      "title": "Employers expect new hires to have a \u2018willingness to learn\u2019",
-      "summary": "While a growing number of organizations want to upskill existing employees, more than a third say they&rsquo;re looking for employees with &ldquo;expertise in new areas.&rdquo;",
-      "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
-      "url": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/",
-      "title": "\u2018I just don\u2019t know the rules anymore\u2019: Nvidia and Jensen Huang\u2019s mockery of modern HR",
-      "summary": "The scandal-ridden executive&#39;s shocking return is antithetical to everything practitioners tell themselves about how organizations should function and how leaders should behave.",
-      "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 13:06:00 -0500",
-      "url": "https://www.hrdive.com/news/nvidia-and-jensen-huang-mockery-of-modern-hr/875789/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/cardi-b-am-i-the-drama-analysis/875706/",
-      "title": "We owe Cardi B \u2014 and all working mothers \u2014 an apology",
-      "summary": "In light of Cardi B&rsquo;s 2027 Grammy Awards nomination, HR Dive reporter Caroline Colvin revisits decade-old claims the rapper would never be successful as a working mother.",
-      "source": "HR Dive",
-      "published": "Wed, 25 Nov 2026 10:29:00 -0500",
-      "url": "https://www.hrdive.com/news/cardi-b-am-i-the-drama-analysis/875706/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/dishonesty-and-unprotected-absences-not-fmla-use-caused-csx-to-fire-worke/875614/",
-      "title": "Dishonesty and unprotected absences, not FMLA use, caused CSX to fire workers, court rules",
-      "summary": "One worker had taken leave on Martin Luther King Jr. Day, Superbowl Sunday, Valentine&rsquo;s Day and Easter Sunday &mdash; despite previous warnings.",
-      "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 15:04:00 -0500",
-      "url": "https://www.hrdive.com/news/dishonesty-and-unprotected-absences-not-fmla-use-caused-csx-to-fire-worke/875614/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/",
-      "title": "Many companies use AI, but few pair it with culture changes, report says",
-      "summary": "CHROs who emphasize the connection between culture and artificial intelligence tool use were &ldquo;twice as likely to sustain superior market performance,&rdquo; per a new report.",
-      "source": "HR Dive",
-      "published": "Tue, 24 Nov 2026 15:04:00 -0500",
-      "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
     }
   ]
 }
