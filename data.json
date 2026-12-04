@@ -1,17 +1,57 @@
 {
-  "generated_at": "2026-12-03T06:22:56+00:00",
+  "generated_at": "2026-12-04T14:23:53+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
     {
-      "id": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/",
-      "title": "House passes bipartisan bill to increase access to background check information",
-      "summary": "Rep. Tim Walberg, R-Mich., said the bill &ldquo;cuts red tape&rdquo; and &ldquo;gives qualified professionals more opportunities to work across state lines.&rdquo;",
+      "id": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
+      "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
+      "summary": "Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.",
+      "source": "HR Dive",
+      "published": "Thu, 03 Dec 2026 16:03:00 -0500",
+      "url": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
+      "title": "All employees want for the holidays is a bonus \u2014 not a party",
+      "summary": "Although company-wide events may be designed to create camaraderie, many workers see attendance as a chore, according to a report from Monster.",
+      "source": "HR Dive",
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/",
+      "title": "Bill that would codify \u2018direct and immediate\u2019 joint employment standard passes the House",
+      "summary": "Supporters of the bill called it &ldquo;a win for Main Street,&rdquo; while critics said it would strip workers of the ability to control employer abuses.",
+      "source": "HR Dive",
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "url": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
+      "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
+      "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
+      "source": "HR Dive",
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/",
+      "title": "Caregiving affects half your workforce: What employers need to know",
+      "summary": "Creating a caregiver-inclusive workplace is not just a perk for employees; it is a competitive advantage for employers, write Bank of America directors.",
+      "source": "HR Dive",
+      "published": "Thu, 03 Dec 2026 11:51:00 -0500",
+      "url": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
+      "title": "The step-by-step career path may be dying",
+      "summary": "Companies need to move away from role-based pathways and toward development that prioritizes &ldquo;emerging, high-priority roles,&rdquo; Gartner said.",
       "source": "HR Dive",
       "published": "Wed, 02 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/"
+      "url": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/"
     },
     {
       "id": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/",
@@ -22,12 +62,12 @@
       "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
     },
     {
-      "id": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
-      "title": "The step-by-step career path may be dying",
-      "summary": "Companies need to move away from role-based pathways and toward development that prioritizes &ldquo;emerging, high-priority roles,&rdquo; Gartner said.",
+      "id": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/",
+      "title": "House passes bipartisan bill to increase access to background check information",
+      "summary": "Rep. Tim Walberg, R-Mich., said the bill &ldquo;cuts red tape&rdquo; and &ldquo;gives qualified professionals more opportunities to work across state lines.&rdquo;",
       "source": "HR Dive",
       "published": "Wed, 02 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/"
+      "url": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/"
     },
     {
       "id": "https://www.hrdive.com/news/job-seekers-want-legal-right-real-ghost-jobs/876117/",
@@ -44,46 +84,6 @@
       "source": "HR Dive",
       "published": "Wed, 02 Dec 2026 08:00:00 -0500",
       "url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/",
-      "title": "9th Circuit revives Union Pacific worker\u2019s eye-test disability claim",
-      "summary": "While the worker failed two railroad-administered vision tests, he passed three similar, privately administered tests during the same period.",
-      "source": "HR Dive",
-      "published": "Tue, 01 Dec 2026 16:07:00 -0500",
-      "url": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/",
-      "title": "Former Trader Joe\u2019s worker alleges sexual orientation bias after firing for kissing co-worker",
-      "summary": "The worker had a contentious workplace relationship with her ex-girlfriend &mdash; but also pointed to a heterosexual co-worker who engaged in similar conduct but was not fired.",
-      "source": "HR Dive",
-      "published": "Tue, 01 Dec 2026 16:07:00 -0500",
-      "url": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
-      "title": "Workers using AI say they feel like managers \u2014 without the training",
-      "summary": "Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said.",
-      "source": "HR Dive",
-      "published": "Tue, 01 Dec 2026 10:30:00 -0500",
-      "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/",
-      "title": "Ex-Walmart employee\u2019s \u2018run-of-the-mill\u2019 workplace conflicts didn\u2019t show bias, 6th Circuit says",
-      "summary": "The case is one of a handful of decisions to wrangle with the limitations of the U.S. Supreme Court&rsquo;s 2024 decision on harm standards under Title VII.",
-      "source": "HR Dive",
-      "published": "Mon, 30 Nov 2026 15:52:00 -0500",
-      "url": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
-      "title": "More employers say AI is driving, not reducing, job growth",
-      "summary": "Entry-level workers are expected to make up a larger percentage of new hires in 2027 than they did in 2025, according to a study from ZipRecruiter.",
-      "source": "HR Dive",
-      "published": "Mon, 30 Nov 2026 15:52:00 -0500",
-      "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/"
     }
   ]
 }
