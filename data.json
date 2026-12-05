@@ -1,10 +1,42 @@
 {
-  "generated_at": "2026-12-04T14:23:53+00:00",
+  "generated_at": "2026-12-05T15:16:29+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
+      "title": "Week in review: \u2018Welcome to the new zero\u2019 labor market",
+      "summary": "We&rsquo;re rounding up last week&rsquo;s top news, including an unexpected drop in total nonfarm payroll in November.",
+      "source": "HR Dive",
+      "published": "Fri, 04 Dec 2026 15:41:00 -0500",
+      "url": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/",
+      "title": "Nexstar prevails in FMLA case despite director\u2019s awkward text message",
+      "summary": "The misdirected message allegedly mused that the company had made the plaintiff &ldquo;uncomfortable enough&rdquo; that she would quit.",
+      "source": "HR Dive",
+      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
+      "url": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
+      "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+      "summary": "The &ldquo;low hire, low fire&rdquo; employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
+      "source": "HR Dive",
+      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
+      "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
+      "title": "Nvidia partners with colleges, universities to develop training courses",
+      "summary": "The classes aim to train people in trade careers such as electrician and maintenance as the company and its suppliers build out the U.S. chip supply chain.",
+      "source": "HR Dive",
+      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
+      "url": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/"
+    },
     {
       "id": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
       "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
@@ -52,38 +84,6 @@
       "source": "HR Dive",
       "published": "Wed, 02 Dec 2026 14:57:00 -0500",
       "url": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/",
-      "title": "Switching organizations for better pay may no longer work. That\u2019s an opportunity for employers.",
-      "summary": "Job seekers who moved internally received a median raise of $3,300, five times the median raise for those who changed employers, Careerminds said.",
-      "source": "HR Dive",
-      "published": "Wed, 02 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/",
-      "title": "House passes bipartisan bill to increase access to background check information",
-      "summary": "Rep. Tim Walberg, R-Mich., said the bill &ldquo;cuts red tape&rdquo; and &ldquo;gives qualified professionals more opportunities to work across state lines.&rdquo;",
-      "source": "HR Dive",
-      "published": "Wed, 02 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/house-passes-bipartisan-bill-to-increase-access-to-background-check-information/876162/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/job-seekers-want-legal-right-real-ghost-jobs/876117/",
-      "title": "Job seekers want to bring the law down on ghost jobs",
-      "summary": "Reacting to well-documented search fatigue, workers said employers should be required by law to affirm job posts are actually for an open position.",
-      "source": "HR Dive",
-      "published": "Wed, 02 Dec 2026 10:40:00 -0500",
-      "url": "https://www.hrdive.com/news/job-seekers-want-legal-right-real-ghost-jobs/876117/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
-      "title": "What do companies need from new hires now?",
-      "summary": "While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
-      "source": "HR Dive",
-      "published": "Wed, 02 Dec 2026 08:00:00 -0500",
-      "url": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/"
     }
   ]
 }
