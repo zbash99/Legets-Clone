@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-06T15:18:58+00:00",
+  "generated_at": "2026-12-07T18:36:33+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/",
+      "title": "Settled: 5 lawsuits employers resolved in November",
+      "summary": "A major aerospace and defense contractor paid millions to settle federal claims that it discriminated against White employees.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 11:47:00 -0500",
+      "url": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
+      "title": "Don\u2019t wait until January: build your 2027 workforce strategy now",
+      "summary": "Prepare for 2027 by identifying talent gaps and aligning workforce plans with business priorities.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+      "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+      "summary": "Approximately 95% of HR professionals say employees use AI daily in roles where it was never part of the job.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/"
+    },
     {
       "id": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
       "title": "Week in review: \u2018Welcome to the new zero\u2019 labor market",
@@ -46,22 +70,6 @@
       "url": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/"
     },
     {
-      "id": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
-      "title": "All employees want for the holidays is a bonus \u2014 not a party",
-      "summary": "Although company-wide events may be designed to create camaraderie, many workers see attendance as a chore, according to a report from Monster.",
-      "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/",
-      "title": "Bill that would codify \u2018direct and immediate\u2019 joint employment standard passes the House",
-      "summary": "Supporters of the bill called it &ldquo;a win for Main Street,&rdquo; while critics said it would strip workers of the ability to control employer abuses.",
-      "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/"
-    },
-    {
       "id": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
       "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
       "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
@@ -70,20 +78,12 @@
       "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/"
     },
     {
-      "id": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/",
-      "title": "Caregiving affects half your workforce: What employers need to know",
-      "summary": "Creating a caregiver-inclusive workplace is not just a perk for employees; it is a competitive advantage for employers, write Bank of America directors.",
+      "id": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
+      "title": "All employees want for the holidays is a bonus \u2014 not a party",
+      "summary": "Although company-wide events may be designed to create camaraderie, many workers see attendance as a chore, according to a report from Monster.",
       "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 11:51:00 -0500",
-      "url": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
-      "title": "The step-by-step career path may be dying",
-      "summary": "Companies need to move away from role-based pathways and toward development that prioritizes &ldquo;emerging, high-priority roles,&rdquo; Gartner said.",
-      "source": "HR Dive",
-      "published": "Wed, 02 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/"
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
     }
   ]
 }
