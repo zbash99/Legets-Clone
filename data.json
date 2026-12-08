@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-07T18:36:33+00:00",
+  "generated_at": "2026-12-08T17:44:58+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
+      "title": "Employees report little support for learning even amid AI pressures",
+      "summary": "Only 16% of the more than 3,400 full-time workers surveyed said they received effective coaching from their manager, according to the Achievers Workforce Institute.",
+      "source": "HR Dive",
+      "published": "Tue, 08 Dec 2026 11:16:00 -0500",
+      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/",
+      "title": "Accenture terminates its Americas CEO over relationship with employee",
+      "summary": "John Walsh was terminated for cause after an independent review discovered &ldquo;an undisclosed personal relationship with an employee,&rdquo; the accounting firm said.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
+      "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
+      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
+      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
+      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
+      "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
+      "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
+      "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
+      "title": "Why on-the-job training is more in vogue \u2014 for some industries",
+      "summary": "Open role descriptions advertising this type of training have more than doubled since 2018, according to Indeed Hiring Lab and the World Economic Forum.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 15:36:00 -0500",
+      "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/"
+    },
     {
       "id": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/",
       "title": "Settled: 5 lawsuits employers resolved in November",
@@ -14,20 +54,20 @@
       "url": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/"
     },
     {
-      "id": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
-      "title": "Don\u2019t wait until January: build your 2027 workforce strategy now",
-      "summary": "Prepare for 2027 by identifying talent gaps and aligning workforce plans with business priorities.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/"
-    },
-    {
       "id": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
       "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
       "summary": "Approximately 95% of HR professionals say employees use AI daily in roles where it was never part of the job.",
       "source": "HR Dive",
       "published": "Mon, 07 Dec 2026 05:00:00 -0500",
       "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
+      "title": "Don\u2019t wait until January: build your 2027 workforce strategy now",
+      "summary": "Prepare for 2027 by identifying talent gaps and aligning workforce plans with business priorities.",
+      "source": "HR Dive",
+      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/"
     },
     {
       "id": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
@@ -44,46 +84,6 @@
       "source": "HR Dive",
       "published": "Fri, 04 Dec 2026 15:40:00 -0500",
       "url": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
-      "title": "Employees are staying at their jobs longer as hiring and quitting slow",
-      "summary": "The &ldquo;low hire, low fire&rdquo; employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
-      "source": "HR Dive",
-      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
-      "url": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
-      "title": "Nvidia partners with colleges, universities to develop training courses",
-      "summary": "The classes aim to train people in trade careers such as electrician and maintenance as the company and its suppliers build out the U.S. chip supply chain.",
-      "source": "HR Dive",
-      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
-      "url": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
-      "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
-      "summary": "Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.",
-      "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 16:03:00 -0500",
-      "url": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
-      "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
-      "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
-      "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
-      "title": "All employees want for the holidays is a bonus \u2014 not a party",
-      "summary": "Although company-wide events may be designed to create camaraderie, many workers see attendance as a chore, according to a report from Monster.",
-      "source": "HR Dive",
-      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/"
     }
   ]
 }
