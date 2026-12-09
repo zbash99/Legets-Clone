@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-08T17:44:58+00:00",
+  "generated_at": "2026-12-09T20:02:53+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+      "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+      "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
+      "source": "HR Dive",
+      "published": "Wed, 09 Dec 2026 14:02:00 -0500",
+      "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/rta-worker-fired-hr/876728/",
+      "title": "Even if a worker isn\u2019t FMLA-eligible yet, their right to leave is protected, 6th Circuit rules",
+      "summary": "The Cincinnati-based appeals court addressed a former HR professional&rsquo;s claim that she was sacked for giving medical leave notice to management.",
+      "source": "HR Dive",
+      "published": "Wed, 09 Dec 2026 14:01:00 -0500",
+      "url": "https://www.hrdive.com/news/rta-worker-fired-hr/876728/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/",
+      "title": "Why Glassdoor chose \u2018surrender\u2019 as its word of 2026",
+      "summary": "The company said workers have resigned themselves to their jobs and are disengaged, overwhelmed and burned out.",
+      "source": "HR Dive",
+      "published": "Wed, 09 Dec 2026 12:17:00 -0500",
+      "url": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/",
+      "title": "Labcorp settles EEOC findings it denied ADA requests for intermittent leave",
+      "summary": "The company will pay $81,100 to a remote worker and $64,400 to a fund for a class of individuals allegedly denied intermittent leave pursuant to a company policy, EEOC said.",
+      "source": "HR Dive",
+      "published": "Tue, 08 Dec 2026 17:25:00 -0500",
+      "url": "https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/dol-finalizes-401k-rule-clearing-the-way-for-cryptocurrency-private-equi/876719/",
+      "title": "DOL finalizes 401(k) rule clearing the way for cryptocurrency, private equity investments",
+      "summary": "Issued Tuesday, the rule will allow retirement plan fiduciaries to safely invest in alternative assets, according to the U.S. Department of Labor.",
+      "source": "HR Dive",
+      "published": "Tue, 08 Dec 2026 17:25:00 -0500",
+      "url": "https://www.hrdive.com/news/dol-finalizes-401k-rule-clearing-the-way-for-cryptocurrency-private-equi/876719/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/",
+      "title": "EEOC votes to end EEO-1, other demographic reporting",
+      "summary": "The 60-year-old programs were unconstitutional and &ldquo;not reasonable, necessary or appropriate for Title VII enforcement,&rdquo; Chair Andrea Lucas said Tuesday.",
+      "source": "HR Dive",
+      "published": "Tue, 08 Dec 2026 15:39:08 -0500",
+      "url": "https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/"
+    },
     {
       "id": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
       "title": "Employees report little support for learning even amid AI pressures",
@@ -12,22 +60,6 @@
       "source": "HR Dive",
       "published": "Tue, 08 Dec 2026 11:16:00 -0500",
       "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/",
-      "title": "Accenture terminates its Americas CEO over relationship with employee",
-      "summary": "John Walsh was terminated for cause after an independent review discovered &ldquo;an undisclosed personal relationship with an employee,&rdquo; the accounting firm said.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
-      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
-      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/"
     },
     {
       "id": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
@@ -38,52 +70,20 @@
       "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/"
     },
     {
-      "id": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
-      "title": "Why on-the-job training is more in vogue \u2014 for some industries",
-      "summary": "Open role descriptions advertising this type of training have more than doubled since 2018, according to Indeed Hiring Lab and the World Economic Forum.",
+      "id": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
+      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
+      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
       "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:36:00 -0500",
-      "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/"
+      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
+      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/"
     },
     {
-      "id": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/",
-      "title": "Settled: 5 lawsuits employers resolved in November",
-      "summary": "A major aerospace and defense contractor paid millions to settle federal claims that it discriminated against White employees.",
+      "id": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/",
+      "title": "Accenture terminates its Americas CEO over relationship with employee",
+      "summary": "John Walsh was terminated for cause after an independent review discovered &ldquo;an undisclosed personal relationship with an employee,&rdquo; the accounting firm said.",
       "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 11:47:00 -0500",
-      "url": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/"
-    },
-    {
-      "id": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
-      "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
-      "summary": "Approximately 95% of HR professionals say employees use AI daily in roles where it was never part of the job.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "url": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/"
-    },
-    {
-      "id": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
-      "title": "Don\u2019t wait until January: build your 2027 workforce strategy now",
-      "summary": "Prepare for 2027 by identifying talent gaps and aligning workforce plans with business priorities.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "url": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
-      "title": "Week in review: \u2018Welcome to the new zero\u2019 labor market",
-      "summary": "We&rsquo;re rounding up last week&rsquo;s top news, including an unexpected drop in total nonfarm payroll in November.",
-      "source": "HR Dive",
-      "published": "Fri, 04 Dec 2026 15:41:00 -0500",
-      "url": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/",
-      "title": "Nexstar prevails in FMLA case despite director\u2019s awkward text message",
-      "summary": "The misdirected message allegedly mused that the company had made the plaintiff &ldquo;uncomfortable enough&rdquo; that she would quit.",
-      "source": "HR Dive",
-      "published": "Fri, 04 Dec 2026 15:40:00 -0500",
-      "url": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/"
+      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
+      "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
     }
   ]
 }
