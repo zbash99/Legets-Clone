@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-09T20:02:53+00:00",
+  "generated_at": "2026-12-10T22:01:01+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
+      "title": "HR should expect capacity to dip as it implements AI, research says",
+      "summary": "&ldquo;HR must first invest time to make time,&rdquo; according to McLean &amp; Co.&nbsp;",
+      "source": "HR Dive",
+      "published": "Thu, 10 Dec 2026 16:38:00 -0500",
+      "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/",
+      "title": "Employees don\u2019t trust the anonymity of workplace surveys",
+      "summary": "More than half of respondents in a recent study said they &ldquo;hold back or soften their answers&rdquo; because they were worried about being identified.",
+      "source": "HR Dive",
+      "published": "Thu, 10 Dec 2026 16:37:00 -0500",
+      "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/",
+      "title": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
+      "summary": "A 5th Circuit decision finding the proxy-voting method of the bill&rsquo;s passage unconstitutional has thrown its future into question.",
+      "source": "HR Dive",
+      "published": "Thu, 10 Dec 2026 16:36:00 -0500",
+      "url": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/",
+      "title": "Senate releases year-end health package",
+      "summary": "The Senate&rsquo;s multi-trillion-dollar legislation&nbsp;includes a potpourri of reforms to price transparency, prior authorizations and more.",
+      "source": "HR Dive",
+      "published": "Thu, 10 Dec 2026 11:34:00 -0500",
+      "url": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/us-measles-cases-35-year-high-what-employers-should-know/876947/",
+      "title": "US measles cases are at a 35-year high. Here\u2019s what employers should know.",
+      "summary": "The nation recently lost its measles elimination status, which is a reminder to revisit workplace protocols to prepare for the possibility of disease outbreaks.",
+      "source": "HR Dive",
+      "published": "Thu, 10 Dec 2026 11:34:00 -0500",
+      "url": "https://www.hrdive.com/news/us-measles-cases-35-year-high-what-employers-should-know/876947/"
+    },
     {
       "id": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
       "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
@@ -44,46 +84,6 @@
       "source": "HR Dive",
       "published": "Tue, 08 Dec 2026 17:25:00 -0500",
       "url": "https://www.hrdive.com/news/dol-finalizes-401k-rule-clearing-the-way-for-cryptocurrency-private-equi/876719/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/",
-      "title": "EEOC votes to end EEO-1, other demographic reporting",
-      "summary": "The 60-year-old programs were unconstitutional and &ldquo;not reasonable, necessary or appropriate for Title VII enforcement,&rdquo; Chair Andrea Lucas said Tuesday.",
-      "source": "HR Dive",
-      "published": "Tue, 08 Dec 2026 15:39:08 -0500",
-      "url": "https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
-      "title": "Employees report little support for learning even amid AI pressures",
-      "summary": "Only 16% of the more than 3,400 full-time workers surveyed said they received effective coaching from their manager, according to the Achievers Workforce Institute.",
-      "source": "HR Dive",
-      "published": "Tue, 08 Dec 2026 11:16:00 -0500",
-      "url": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
-      "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
-      "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/",
-      "title": "EEOC pregnancy bias lawsuit may proceed against Florida poker firm, judge rules",
-      "summary": "The landmark law protecting pregnant workers remains codified even as the 5th U.S. Circuit Court of Appeals found the law unconstitutional.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/eeoc-pregnancy-bias-lawsuit-may-proceed-despite-texas-court-finding-pwfa/876596/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/",
-      "title": "Accenture terminates its Americas CEO over relationship with employee",
-      "summary": "John Walsh was terminated for cause after an independent review discovered &ldquo;an undisclosed personal relationship with an employee,&rdquo; the accounting firm said.",
-      "source": "HR Dive",
-      "published": "Mon, 07 Dec 2026 15:37:00 -0500",
-      "url": "https://www.hrdive.com/news/accenture-terminates-americas-ceo-over-relationship-with-employee/876582/"
     }
   ]
 }
