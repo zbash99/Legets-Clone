@@ -1,25 +1,73 @@
 {
-  "generated_at": "2026-12-13T20:58:41+00:00",
+  "generated_at": "2026-12-15T00:43:26+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
     {
-      "id": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
-      "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
-      "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
+      "id": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
+      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
       "source": "HR Dive",
-      "published": "Fri, 11 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/"
+      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
+      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
     },
     {
-      "id": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/",
-      "title": "Week in review: EEO-1 \u2018not reasonable\u2019 for Title VII enforcement",
-      "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including the percentage of front-line workers who said artificial intelligence tools made them feel burned out.",
+      "id": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
+      "title": "This job market is exhausting for everyone",
+      "summary": "Job seekers are frustrated about ghost jobs while recruiters are questioning the viability of their applicants, surveys show.",
       "source": "HR Dive",
-      "published": "Fri, 11 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
+      "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/kroger-under-investigation-by-labor-department/877238/",
+      "title": "Kroger under investigation by Labor Department",
+      "summary": "The federal agency suspended processing applications by the grocer to bring in workers from outside the U.S. as it looks into the company&rsquo;s use of foreign labor programs.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 15:58:00 -0500",
+      "url": "https://www.hrdive.com/news/kroger-under-investigation-by-labor-department/877238/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
+      "title": "\u2018The new wrinkle\u2019: AI is making workers want to quit, studies suggest",
+      "summary": "Recent reports show that the cognitive load of mandated AI use is becoming too much for a lot of workers to bear.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 15:58:00 -0500",
+      "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/5-new-rules-to-keep-aware-of-moving-into-2027/877183/",
+      "title": "5 new rules to keep aware of moving into 2027",
+      "summary": "The federal government released a flurry of rules in the last moments of 2026 that will take effect early next year.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 12:22:00 -0500",
+      "url": "https://www.hrdive.com/news/5-new-rules-to-keep-aware-of-moving-into-2027/877183/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/3-reasons-disconnected-technology-costs-in-benefits-management/875819/",
+      "title": "3 reasons disconnected technology costs in benefits management",
+      "summary": "Disconnected benefits technology wastes time, limits visibility and frustrates employees. Discover the hidden costs and benefits of unified systems.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/3-reasons-disconnected-technology-costs-in-benefits-management/875819/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/how-to-help-employees-prepare-for-the-future-with-hsa-investing/875154/",
+      "title": "How to help employees prepare for the future with HSA investing",
+      "summary": "For employers looking to help employees build financial security, HSA investing is a way to do more with a benefit you may already offer.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/how-to-help-employees-prepare-for-the-future-with-hsa-investing/875154/"
+    },
+    {
+      "id": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/",
+      "title": "Surviving the 401(k) audit: How small businesses can overcome the compliance workload",
+      "summary": "Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.",
+      "source": "HR Dive",
+      "published": "Mon, 14 Dec 2026 05:00:00 -0500",
+      "url": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/"
     },
     {
       "id": "https://www.hrdive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/877107/",
@@ -30,60 +78,12 @@
       "url": "https://www.hrdive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/877107/"
     },
     {
-      "id": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
-      "title": "HR should expect capacity to dip as it implements AI, research says",
-      "summary": "&ldquo;HR must first invest time to make time,&rdquo; according to McLean &amp; Co.&nbsp;",
+      "id": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/",
+      "title": "Week in review: EEO-1 \u2018not reasonable\u2019 for Title VII enforcement",
+      "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including the percentage of front-line workers who said artificial intelligence tools made them feel burned out.",
       "source": "HR Dive",
-      "published": "Thu, 10 Dec 2026 16:38:00 -0500",
-      "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/",
-      "title": "Employees don\u2019t trust the anonymity of workplace surveys",
-      "summary": "More than half of respondents in a recent study said they &ldquo;hold back or soften their answers&rdquo; because they were worried about being identified.",
-      "source": "HR Dive",
-      "published": "Thu, 10 Dec 2026 16:37:00 -0500",
-      "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/",
-      "title": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
-      "summary": "A 5th Circuit decision finding the proxy-voting method of the bill&rsquo;s passage unconstitutional has thrown its future into question.",
-      "source": "HR Dive",
-      "published": "Thu, 10 Dec 2026 16:36:00 -0500",
-      "url": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/us-measles-cases-35-year-high-what-employers-should-know/876947/",
-      "title": "US measles cases are at a 35-year high. Here\u2019s what employers should know.",
-      "summary": "The nation recently lost its measles elimination status, which is a reminder to revisit workplace protocols to prepare for the possibility of disease outbreaks.",
-      "source": "HR Dive",
-      "published": "Thu, 10 Dec 2026 11:34:00 -0500",
-      "url": "https://www.hrdive.com/news/us-measles-cases-35-year-high-what-employers-should-know/876947/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/",
-      "title": "Senate releases year-end health package",
-      "summary": "The Senate&rsquo;s multi-trillion-dollar legislation&nbsp;includes a potpourri of reforms to price transparency, prior authorizations and more.",
-      "source": "HR Dive",
-      "published": "Thu, 10 Dec 2026 11:34:00 -0500",
-      "url": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
-      "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
-      "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
-      "source": "HR Dive",
-      "published": "Wed, 09 Dec 2026 14:02:00 -0500",
-      "url": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/rta-worker-fired-hr/876728/",
-      "title": "Even if a worker isn\u2019t FMLA-eligible yet, their right to leave is protected, 6th Circuit rules",
-      "summary": "The Cincinnati-based appeals court addressed a former HR professional&rsquo;s claim that she was sacked for giving medical leave notice to management.",
-      "source": "HR Dive",
-      "published": "Wed, 09 Dec 2026 14:01:00 -0500",
-      "url": "https://www.hrdive.com/news/rta-worker-fired-hr/876728/"
+      "published": "Fri, 11 Dec 2026 16:02:00 -0500",
+      "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
     }
   ]
 }
