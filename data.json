@@ -1,10 +1,42 @@
 {
-  "generated_at": "2026-12-15T00:43:26+00:00",
+  "generated_at": "2026-12-16T01:57:40+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
+      "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+      "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
+      "title": "Alleged failure to accommodate Christian nurse\u2019s beliefs about gender leads to EEOC charges",
+      "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
+      "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+      "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
+      "title": "The leadership bench crisis may already be here",
+      "summary": "Traditional paths to leadership have crumbled in the wake of frequent restructuring, DDI said.",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 11:33:00 -0500",
+      "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/"
+    },
     {
       "id": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
       "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
@@ -52,38 +84,6 @@
       "source": "HR Dive",
       "published": "Mon, 14 Dec 2026 05:00:00 -0500",
       "url": "https://www.hrdive.com/spons/3-reasons-disconnected-technology-costs-in-benefits-management/875819/"
-    },
-    {
-      "id": "https://www.hrdive.com/spons/how-to-help-employees-prepare-for-the-future-with-hsa-investing/875154/",
-      "title": "How to help employees prepare for the future with HSA investing",
-      "summary": "For employers looking to help employees build financial security, HSA investing is a way to do more with a benefit you may already offer.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 05:00:00 -0500",
-      "url": "https://www.hrdive.com/spons/how-to-help-employees-prepare-for-the-future-with-hsa-investing/875154/"
-    },
-    {
-      "id": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/",
-      "title": "Surviving the 401(k) audit: How small businesses can overcome the compliance workload",
-      "summary": "Discover how small businesses can beat costly 401(k) audit fees and compliance headaches with automation.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 05:00:00 -0500",
-      "url": "https://www.hrdive.com/spons/surviving-the-401k-audit-how-small-businesses-can-overcome-the-complianc/876374/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/877107/",
-      "title": "Healthcare costs are expected to become more volatile in 2027",
-      "summary": "Employers may need to reassess how they manage their benefits in order to provide plans that meet employees&rsquo; needs while offering some measure of affordability.",
-      "source": "HR Dive",
-      "published": "Fri, 11 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/877107/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/",
-      "title": "Week in review: EEO-1 \u2018not reasonable\u2019 for Title VII enforcement",
-      "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including the percentage of front-line workers who said artificial intelligence tools made them feel burned out.",
-      "source": "HR Dive",
-      "published": "Fri, 11 Dec 2026 16:02:00 -0500",
-      "url": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
     }
   ]
 }
