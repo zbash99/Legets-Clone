@@ -1,10 +1,26 @@
 {
-  "generated_at": "2026-12-16T16:45:57+00:00",
+  "generated_at": "2026-12-17T12:29:15+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
+      "title": "Less than a third of employers say they\u2019re prioritizing pay changes",
+      "summary": "&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
+      "source": "HR Dive",
+      "published": "Wed, 16 Dec 2026 14:55:00 -0500",
+      "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+      "title": "Front-line workers say they\u2019re not empowered to help customers",
+      "summary": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
+      "source": "HR Dive",
+      "published": "Wed, 16 Dec 2026 14:54:00 -0500",
+      "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
+    },
     {
       "id": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
       "title": "Most people say they want to work at companies that prioritize DEI",
@@ -12,22 +28,6 @@
       "source": "HR Dive",
       "published": "Wed, 16 Dec 2026 10:48:00 -0500",
       "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-      "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-      "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
-      "title": "Alleged failure to accommodate Christian nurse\u2019s beliefs about gender leads to EEOC charges",
-      "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/"
     },
     {
       "id": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
@@ -38,20 +38,28 @@
       "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
     },
     {
+      "id": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
+      "title": "Alleged failure to accommodate Christian nurse\u2019s beliefs about gender leads to EEOC charges",
+      "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
+      "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+      "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
+      "source": "HR Dive",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
+    },
+    {
       "id": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
       "title": "The leadership bench crisis may already be here",
       "summary": "Traditional paths to leadership have crumbled in the wake of frequent restructuring, DDI said.",
       "source": "HR Dive",
       "published": "Tue, 15 Dec 2026 11:33:00 -0500",
       "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
-      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
-      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
-      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
     },
     {
       "id": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
@@ -62,12 +70,12 @@
       "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/"
     },
     {
-      "id": "https://www.hrdive.com/news/kroger-under-investigation-by-labor-department/877238/",
-      "title": "Kroger under investigation by Labor Department",
-      "summary": "The federal agency suspended processing applications by the grocer to bring in workers from outside the U.S. as it looks into the company&rsquo;s use of foreign labor programs.",
+      "id": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
+      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
       "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 15:58:00 -0500",
-      "url": "https://www.hrdive.com/news/kroger-under-investigation-by-labor-department/877238/"
+      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
+      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
     },
     {
       "id": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
@@ -76,14 +84,6 @@
       "source": "HR Dive",
       "published": "Mon, 14 Dec 2026 15:58:00 -0500",
       "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/5-new-rules-to-keep-aware-of-moving-into-2027/877183/",
-      "title": "5 new rules to keep aware of moving into 2027",
-      "summary": "The federal government released a flurry of rules in the last moments of 2026 that will take effect early next year.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 12:22:00 -0500",
-      "url": "https://www.hrdive.com/news/5-new-rules-to-keep-aware-of-moving-into-2027/877183/"
     }
   ]
 }
