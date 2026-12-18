@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-17T12:29:15+00:00",
+  "generated_at": "2026-12-18T12:03:45+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
+      "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+      "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+      "source": "HR Dive",
+      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
+      "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+      "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+      "summary": "If employees don&rsquo;t know how their skills will be valued, organizations may not be ready for what&rsquo;s next, a Perceptyx leader said.",
+      "source": "HR Dive",
+      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
+      "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
+      "title": "6 tips to keep your HR team happy this holiday season",
+      "summary": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
+      "source": "HR Dive",
+      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
+      "url": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+      "title": "What is slowing time-to-hire?",
+      "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+      "source": "HR Dive",
+      "published": "Thu, 17 Dec 2026 15:54:00 -0500",
+      "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+      "title": "Is the holiday bonus disappearing?",
+      "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
+      "source": "HR Dive",
+      "published": "Thu, 17 Dec 2026 12:09:00 -0500",
+      "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/"
+    },
     {
       "id": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
       "title": "Less than a third of employers say they\u2019re prioritizing pay changes",
@@ -30,22 +70,6 @@
       "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/"
     },
     {
-      "id": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
-      "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
-      "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
-      "title": "Alleged failure to accommodate Christian nurse\u2019s beliefs about gender leads to EEOC charges",
-      "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/"
-    },
-    {
       "id": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
       "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
       "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
@@ -54,36 +78,12 @@
       "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
     },
     {
-      "id": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
-      "title": "The leadership bench crisis may already be here",
-      "summary": "Traditional paths to leadership have crumbled in the wake of frequent restructuring, DDI said.",
+      "id": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
+      "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
+      "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
       "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 11:33:00 -0500",
-      "url": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/",
-      "title": "This job market is exhausting for everyone",
-      "summary": "Job seekers are frustrated about ghost jobs while recruiters are questioning the viability of their applicants, surveys show.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
-      "url": "https://www.hrdive.com/news/this-job-market-is-exhausting-for-everyone/877137/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
-      "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
-      "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 15:59:00 -0500",
-      "url": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/",
-      "title": "\u2018The new wrinkle\u2019: AI is making workers want to quit, studies suggest",
-      "summary": "Recent reports show that the cognitive load of mandated AI use is becoming too much for a lot of workers to bear.",
-      "source": "HR Dive",
-      "published": "Mon, 14 Dec 2026 15:58:00 -0500",
-      "url": "https://www.hrdive.com/news/ai-is-making-workers-quit-december-2026/877284/"
+      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
+      "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
     }
   ]
 }
