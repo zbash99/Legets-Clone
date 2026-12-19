@@ -1,10 +1,42 @@
 {
-  "generated_at": "2026-12-18T12:03:45+00:00",
+  "generated_at": "2026-12-19T11:34:20+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+      "title": "Americans\u2019 support for single-payer healthcare hits record high: Gallup",
+      "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+      "source": "HR Dive",
+      "published": "Fri, 18 Dec 2026 14:58:00 -0500",
+      "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+      "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+      "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including a new rule regarding foreign worker wage tiers.",
+      "source": "HR Dive",
+      "published": "Fri, 18 Dec 2026 14:58:00 -0500",
+      "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+      "title": "Employers\u2019 mandatory union meetings are back on the table, NLRB says",
+      "summary": "The decision represents one of the first major efforts to undo the Biden administration&rsquo;s labor-friendly agenda at the board.",
+      "source": "HR Dive",
+      "published": "Fri, 18 Dec 2026 14:57:00 -0500",
+      "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+      "title": "4 in 10 US workers say they\u2019re eyeing the door going into 2027",
+      "summary": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
+      "source": "HR Dive",
+      "published": "Fri, 18 Dec 2026 14:57:00 -0500",
+      "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
+    },
     {
       "id": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
       "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
@@ -52,38 +84,6 @@
       "source": "HR Dive",
       "published": "Wed, 16 Dec 2026 14:55:00 -0500",
       "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
-      "title": "Front-line workers say they\u2019re not empowered to help customers",
-      "summary": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
-      "source": "HR Dive",
-      "published": "Wed, 16 Dec 2026 14:54:00 -0500",
-      "url": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
-      "title": "Most people say they want to work at companies that prioritize DEI",
-      "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-      "source": "HR Dive",
-      "published": "Wed, 16 Dec 2026 10:48:00 -0500",
-      "url": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-      "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-      "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
-      "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
-      "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
-      "source": "HR Dive",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0500",
-      "url": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/"
     }
   ]
 }
