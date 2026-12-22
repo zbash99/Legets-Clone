@@ -1,10 +1,42 @@
 {
-  "generated_at": "2026-12-21T14:24:55+00:00",
+  "generated_at": "2026-12-22T13:34:47+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
+      "title": "Trump\u2019s EEOC picks meet mixed end as Senate adjourns",
+      "summary": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+      "source": "HR Dive",
+      "published": "Mon, 21 Dec 2026 15:47:00 -0500",
+      "url": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/",
+      "title": "Creative perks \u2014 and cash \u2014 go a long way for workers",
+      "summary": "Employees continuously say they are struggling, and employers can help.&nbsp;",
+      "source": "HR Dive",
+      "published": "Mon, 21 Dec 2026 15:47:00 -0500",
+      "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
+      "title": "Pilots challenge airline\u2019s $80K penalty aimed at recouping training costs",
+      "summary": "The class-action lawsuit claimed that the policy effectively punished pilots who attempted to leave the company and seek other employment.",
+      "source": "HR Dive",
+      "published": "Mon, 21 Dec 2026 11:52:00 -0500",
+      "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
+      "title": "Texas judge rules OSHA walkaround rule unlawful",
+      "summary": "A U.S. district court handed the U.S. Chamber of Commerce and employer groups a win by eliminating the rule that allowed third-party representatives to join in on job site inspections.",
+      "source": "HR Dive",
+      "published": "Mon, 21 Dec 2026 11:52:00 -0500",
+      "url": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/"
+    },
     {
       "id": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
       "title": "Americans\u2019 support for single-payer healthcare hits record high: Gallup",
@@ -52,38 +84,6 @@
       "source": "HR Dive",
       "published": "Thu, 17 Dec 2026 15:55:00 -0500",
       "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
-      "title": "6 tips to keep your HR team happy this holiday season",
-      "summary": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
-      "source": "HR Dive",
-      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
-      "url": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
-      "title": "What is slowing time-to-hire?",
-      "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
-      "source": "HR Dive",
-      "published": "Thu, 17 Dec 2026 15:54:00 -0500",
-      "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
-      "title": "Is the holiday bonus disappearing?",
-      "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
-      "source": "HR Dive",
-      "published": "Thu, 17 Dec 2026 12:09:00 -0500",
-      "url": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
-      "title": "Less than a third of employers say they\u2019re prioritizing pay changes",
-      "summary": "&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
-      "source": "HR Dive",
-      "published": "Wed, 16 Dec 2026 14:55:00 -0500",
-      "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/"
     }
   ]
 }
