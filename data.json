@@ -1,17 +1,41 @@
 {
-  "generated_at": "2026-12-22T13:34:47+00:00",
+  "generated_at": "2026-12-23T13:12:18+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
     {
-      "id": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
-      "title": "Trump\u2019s EEOC picks meet mixed end as Senate adjourns",
-      "summary": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+      "id": "https://www.hrdive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886524/",
+      "title": "Trump administration revives proposal to expand association health plans",
+      "summary": "The U.S. Department of Labor is taking another swing at expanding AHPs, controversial coverage that allows small businesses to pool resources and join the same health plan. This time it&rsquo;s different, officials argue",
       "source": "HR Dive",
-      "published": "Mon, 21 Dec 2026 15:47:00 -0500",
-      "url": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/"
+      "published": "Tue, 22 Dec 2026 15:19:00 -0500",
+      "url": "https://www.hrdive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886524/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/",
+      "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
+      "summary": "The Washington, D.C.-based restaurant will pay $60,000 following the worker&rsquo;s alleged firing for asking to extend her leave due to her baby being born later than expected.",
+      "source": "HR Dive",
+      "published": "Tue, 22 Dec 2026 15:18:00 -0500",
+      "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/religious-accommodations-in-the-workplace-what-employers-need-to-know/886570/",
+      "title": "Religious accommodations in the workplace: what employers need to know",
+      "summary": "Recent trends suggest religious discrimination and accommodation remain enforcement priorities for the U.S. Equal Employment Opportunity Commission, write&nbsp;Joycelyn Stevenson and Amber Isom-Thompson of Littler.",
+      "source": "HR Dive",
+      "published": "Tue, 22 Dec 2026 15:18:00 -0500",
+      "url": "https://www.hrdive.com/news/religious-accommodations-in-the-workplace-what-employers-need-to-know/886570/"
+    },
+    {
+      "id": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/",
+      "title": "Lack of L&D means companies may have to limit the scope of their work",
+      "summary": "Critical expertise is increasingly limited to fewer people, while the hope for short-term gains leads companies to opt out of talent development, a report said.",
+      "source": "HR Dive",
+      "published": "Tue, 22 Dec 2026 11:12:00 -0500",
+      "url": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/"
     },
     {
       "id": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/",
@@ -22,12 +46,12 @@
       "url": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/"
     },
     {
-      "id": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
-      "title": "Pilots challenge airline\u2019s $80K penalty aimed at recouping training costs",
-      "summary": "The class-action lawsuit claimed that the policy effectively punished pilots who attempted to leave the company and seek other employment.",
+      "id": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
+      "title": "Trump\u2019s EEOC picks meet mixed end as Senate adjourns",
+      "summary": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
       "source": "HR Dive",
-      "published": "Mon, 21 Dec 2026 11:52:00 -0500",
-      "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/"
+      "published": "Mon, 21 Dec 2026 15:47:00 -0500",
+      "url": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/"
     },
     {
       "id": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
@@ -38,12 +62,12 @@
       "url": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/"
     },
     {
-      "id": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
-      "title": "Americans\u2019 support for single-payer healthcare hits record high: Gallup",
-      "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+      "id": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
+      "title": "Pilots challenge airline\u2019s $80K penalty aimed at recouping training costs",
+      "summary": "The class-action lawsuit claimed that the policy effectively punished pilots who attempted to leave the company and seek other employment.",
       "source": "HR Dive",
-      "published": "Fri, 18 Dec 2026 14:58:00 -0500",
-      "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+      "published": "Mon, 21 Dec 2026 11:52:00 -0500",
+      "url": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/"
     },
     {
       "id": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
@@ -54,36 +78,12 @@
       "url": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/"
     },
     {
-      "id": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
-      "title": "Employers\u2019 mandatory union meetings are back on the table, NLRB says",
-      "summary": "The decision represents one of the first major efforts to undo the Biden administration&rsquo;s labor-friendly agenda at the board.",
+      "id": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+      "title": "Americans\u2019 support for single-payer healthcare hits record high: Gallup",
+      "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
       "source": "HR Dive",
-      "published": "Fri, 18 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
-      "title": "4 in 10 US workers say they\u2019re eyeing the door going into 2027",
-      "summary": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
-      "source": "HR Dive",
-      "published": "Fri, 18 Dec 2026 14:57:00 -0500",
-      "url": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
-      "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
-      "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
-      "source": "HR Dive",
-      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
-      "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
-      "title": "Employees worry leaders will give AI the credit for their work, survey finds",
-      "summary": "If employees don&rsquo;t know how their skills will be valued, organizations may not be ready for what&rsquo;s next, a Perceptyx leader said.",
-      "source": "HR Dive",
-      "published": "Thu, 17 Dec 2026 15:55:00 -0500",
-      "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/"
+      "published": "Fri, 18 Dec 2026 14:58:00 -0500",
+      "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
     }
   ]
 }
