@@ -1,10 +1,18 @@
 {
-  "generated_at": "2026-12-28T15:42:36+00:00",
+  "generated_at": "2026-12-29T14:38:19+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/",
+      "title": "DOL finalizes rule restricting joint employment liability",
+      "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+      "source": "HR Dive",
+      "published": "Mon, 28 Dec 2026 10:26:58 -0500",
+      "url": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+    },
     {
       "id": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
       "title": "7 state and local updates to know from 2026",
@@ -76,14 +84,6 @@
       "source": "HR Dive",
       "published": "Tue, 22 Dec 2026 15:18:00 -0500",
       "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/religious-accommodations-in-the-workplace-what-employers-need-to-know/886570/",
-      "title": "Religious accommodations in the workplace: what employers need to know",
-      "summary": "Recent trends suggest religious discrimination and accommodation remain enforcement priorities for the U.S. Equal Employment Opportunity Commission, write&nbsp;Joycelyn Stevenson and Amber Isom-Thompson of Littler.",
-      "source": "HR Dive",
-      "published": "Tue, 22 Dec 2026 15:18:00 -0500",
-      "url": "https://www.hrdive.com/news/religious-accommodations-in-the-workplace-what-employers-need-to-know/886570/"
     }
   ]
 }
