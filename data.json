@@ -1,10 +1,18 @@
 {
-  "generated_at": "2026-12-31T13:57:52+00:00",
+  "generated_at": "2027-01-01T14:35:56+00:00",
   "bill_count": 0,
   "bills": [],
   "rulings": [],
   "comments": [],
   "news": [
+    {
+      "id": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+      "title": "ICIMS has been down for weeks. What should HR do now?",
+      "summary": "The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.",
+      "source": "HR Dive",
+      "published": "Thu, 31 Dec 2026 10:12:00 -0500",
+      "url": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/"
+    },
     {
       "id": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/",
       "title": "DOL finalizes rule restricting joint employment liability",
@@ -76,14 +84,6 @@
       "source": "HR Dive",
       "published": "Tue, 22 Dec 2026 15:19:00 -0500",
       "url": "https://www.hrdive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886524/"
-    },
-    {
-      "id": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/",
-      "title": "Proper 21 settles charges it pressured pregnant worker to take leave before due date",
-      "summary": "The Washington, D.C.-based restaurant will pay $60,000 following the worker&rsquo;s alleged firing for asking to extend her leave due to her baby being born later than expected.",
-      "source": "HR Dive",
-      "published": "Tue, 22 Dec 2026 15:18:00 -0500",
-      "url": "https://www.hrdive.com/news/proper-21-settles-charges-it-pressured-pregnant-worker-to-take-leave/886582/"
     }
   ]
 }
